@@ -20,7 +20,7 @@ We as developers are always learning.  Whether you have just started to dabble i
   * Import existing PDF document(s) as documents or all pages combined into one document
   * Rearrange pages in a document
   * Copy pages of one document into another ([Ctrl] + drop)
-
+<br></br><br></br>
 
 # Current goals
 ### Short-term
