@@ -57,5 +57,6 @@ We as developers are always learning.  Whether you have just started to dabble i
   * Window stats (position/size & full-screen/minimized)
 * In-app security (able to unlock the PDF without the need for external apps)
 * Just one file (dlls are included in exe file - themes & save file omitted)
+* Plug-ins (extensions)!
 
 
